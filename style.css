@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.game {
+    background: rgba(0,0,0,0.35);
+    padding: 20px;
+    border-radius: 15px;
+    width: 95%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.players {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.player {
+    width: 48%;
+    padding: 10px;
+    border-radius: 10px;
+    background: rgba(255,255,255,0.1);
+}
+
+.player img {
+    width: 50px;
+}
+
+.active {
+    border: 2px solid #ffcc00;
+}
+
+.dice-container img {
+    width: 100px;
+    margin: 15px 0;
+}
+
+.roll {
+    animation: shake 0.5s;
+}
+
+@keyframes shake {
+    0% { transform: rotate(0); }
+    25% { transform: rotate(20deg); }
+    50% { transform: rotate(-20deg); }
+    75% { transform: rotate(15deg); }
+    100% { transform: rotate(0); }
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #ffcc00;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffdd33;
+}
+
+#message {
+    margin-top: 10px;
+    font-size: 16px;
+}
